@@ -1,0 +1,155 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+
+}
+
+h1 {
+    margin: 0;
+}
+
+/* FIN DE GENERALES */
+
+/* NUEVA CONFIGURACION HEADER*/
+
+
+header {
+
+    padding: 1em 0;
+}
+
+.header-image {
+    max-width: 25%;
+    height: auto;
+    margin-bottom: 0.5em;
+}
+
+.header-content {
+    max-width: 1000px; /* Ancho máximo del contenido */
+    margin: 0 auto; /* Centrar el contenido horizontalmente */
+    padding: 0 20px; /* Espaciado interno para el contenido */
+    box-sizing: border-box; /* Incluir padding en el ancho total */
+}
+
+/* FIN NUEVA CONFIGURACION HEADER*/
+
+
+/* INICIO DE FORMULARIO DE CUERPO */
+main {
+    padding: 2em;
+    margin-bottom: 15em;
+    text-align: center;
+
+}
+
+h2 {
+    margin-bottom: 1em;
+}
+
+form {
+    display: inline-block;
+    text-align: center;
+    max-width: 400px;
+    margin-top: 2em;  
+}
+
+label, select, input, button {
+    display: block;
+    width: 100%;
+    margin-bottom: 1em;
+}
+
+input, select {
+    padding: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* NUEVA FORMA DE MAIN */
+
+input[type=email] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px; /* Espacio entre el input y el botón */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Incluir padding y border en el ancho total */
+}
+
+button {
+    background-color: #0073e6;
+    color: white;
+    border: none;
+    padding: 0.7em;
+    border-radius: 5px;
+    cursor: pointer;
+
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #005bb5;
+}
+
+
+/* FIN FORMULARIO DE CUERPO */
+
+
+/* NUEVO FOOTER */
+
+
+footer {
+    
+    text-align: center;
+    padding: 1em 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+
+.portaforza a {
+    color: white; /* Color del texto */
+    text-decoration: none; /* Eliminar subrayado */
+    font-weight: bold; /* Texto en negrita */
+}
+
+.portaforza a:hover {
+    color: white; /* Cambiar color al pasar el ratón */
+}
+
+.astacioco a {
+    color: white; /* Color del texto */
+    text-decoration: none; /* Eliminar subrayado */
+    font-weight: bold; /* Texto en negrita */
+}
+
+.astacioco a:hover {
+    color: white; /* Cambiar color al pasar el ratón */
+}
+
+#footer-astacio {
+    color: #fff;
+}
+
+
+/* Media queries para hacer responsivo */
+@media (max-width: 768px) {
+    .header-content {
+        padding: 0 10px; /* Reducir padding en pantallas pequeñas */
+    }
+
+    p {
+        font-size: 1em; /* Reducir tamaño de fuente en pantallas pequeñas */
+    }
+}
+
+@media (max-width: 480px) {
+    p {
+        font-size: 0.9em; /* Ajuste adicional de tamaño de fuente para pantallas muy pequeñas */
+    }
+}
