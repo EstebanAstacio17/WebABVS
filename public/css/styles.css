@@ -71,6 +71,7 @@ input, select {
 
 /* NUEVA FORMA DE MAIN */
 
+
 input[type=email] {
     width: 100%;
     padding: 10px;
@@ -79,6 +80,9 @@ input[type=email] {
     border-radius: 4px;
     box-sizing: border-box; /* Incluir padding y border en el ancho total */
 }
+
+
+
 
 button {
     background-color: #0073e6;
