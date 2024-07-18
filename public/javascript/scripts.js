@@ -9,22 +9,29 @@ document.getElementById('service-form').addEventListener('submit', function(even
     
     // Recoge los datos del formulario
     const service = document.getElementById('services').value;
+    const name = document.getElementById('name').value;
+    const phone = document.getElementById('phone').value;
     const email = document.getElementById('email').value;
+
 
     // Parámetros para enviar a EmailJS
     const templateParams = {
         service: service,
+        name: name,
+        phone: phone,
         email: email
     };
 
     // Reemplaza 'YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID' y 'YOUR_USER_ID' con tus valores de EmailJS
-    emailjs.send('service_e39d9iu', 'template_pvgtzrr', templateParams)
+    emailjs.send('service_rmgj8df', 'template_dtvylv8', templateParams)
         .then(function(response) {
             console.log('SUCCESS!', response.status, response.text);
             alert('¡Gracias! Pronto nos pondremos en contacto contigo.');
 
             // Limpia los campos del formulario
             document.getElementById('services').value = '';
+            document.getElementById('name').value = '';
+            document.getElementById('phone').value = '';
             document.getElementById('email').value = '';
             document.getElementById('not-a-robot').checked = false;
         }, function(error) {

@@ -3,7 +3,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f4f4f4;
+    background-color: #333;
     color: #333;
 
 }
@@ -12,6 +12,12 @@ h1 {
     margin: 0;
 }
 
+
+#cuerpo {
+    background-color: #6634c8;
+    color: #fff;
+    margin-top: 100px; /* Ajusta este valor según la altura de tu header */
+}
 /* FIN DE GENERALES */
 
 /* NUEVA CONFIGURACION HEADER*/
@@ -19,13 +25,24 @@ h1 {
 
 header {
 
-    padding: 1em 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; /* Asegúrate de que esté por encima de otros elementos */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para darle profundidad */
+
+   
 }
 
 .header-image {
-    max-width: 25%;
+    max-width: 100%;
     height: auto;
     margin-bottom: 0.5em;
+
+    max-height: 50px; /* Ajusta la altura de la imagen según sea necesario */
+    margin: 10px 0; /* Margen opcional para centrar verticalmente */
+    
 }
 
 .header-content {
@@ -33,6 +50,10 @@ header {
     margin: 0 auto; /* Centrar el contenido horizontalmente */
     padding: 0 20px; /* Espaciado interno para el contenido */
     box-sizing: border-box; /* Incluir padding en el ancho total */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* FIN NUEVA CONFIGURACION HEADER*/
@@ -41,7 +62,8 @@ header {
 /* INICIO DE FORMULARIO DE CUERPO */
 main {
     padding: 2em;
-    margin-bottom: 15em;
+    margin-bottom: 10em;
+    margin-top: auto;
     text-align: center;
 
 }
@@ -71,6 +93,25 @@ input, select {
 
 /* NUEVA FORMA DE MAIN */
 
+#service-form {
+    width: 100%;
+    max-width: 500px; /* Ajusta según el diseño deseado */
+}
+
+#service-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+
+
+
+
+
+
+
+
 
 input[type=email] {
     width: 100%;
@@ -97,6 +138,7 @@ button {
 
 button:hover {
     background-color: #005bb5;
+    
 }
 
 
@@ -109,7 +151,7 @@ button:hover {
 footer {
     
     text-align: center;
-    padding: 1em 0;
+    padding: 0.1em 0;
     position: fixed;
     width: 100%;
     bottom: 0;
@@ -143,6 +185,7 @@ footer {
 
 /* Media queries para hacer responsivo */
 @media (max-width: 768px) {
+
     .header-content {
         padding: 0 10px; /* Reducir padding en pantallas pequeñas */
     }
@@ -150,10 +193,60 @@ footer {
     p {
         font-size: 1em; /* Reducir tamaño de fuente en pantallas pequeñas */
     }
+
+    /* Ocultar h3 en pantallas más pequeñas */
+    .header-content h3 {
+        display: none;
+    }
+
+    /* Ajustar el espacio del header a la imagen */
+    .header-content {
+        padding: 10px;
+    }
+
+
+    /*para footer */
+    #footer-astacio .header-image {
+        display: none;
+    }
+
+    /* Ajustar el espacio del footer */
+    #footer-astacio .container {
+        padding: 10px 0;
+    }
+
+    
 }
 
 @media (max-width: 480px) {
     p {
         font-size: 0.9em; /* Ajuste adicional de tamaño de fuente para pantallas muy pequeñas */
+    }
+
+    .header-content {
+        padding: 0 10px; /* Reducir padding en pantallas pequeñas */
+    }
+
+    
+
+    /* Ocultar h3 en pantallas más pequeñas */
+    .header-content h3 {
+        display: none;
+    }
+
+    /* Ajustar el espacio del header a la imagen */
+    .header-content {
+        padding: 10px;
+    }
+
+
+    /*para footer */
+    #footer-astacio .header-image {
+        display: none;
+    }
+
+    /* Ajustar el espacio del footer */
+    #footer-astacio .container {
+        padding: 10px 0;
     }
 }
