@@ -1,3 +1,11 @@
+# Robots.txt for ABVS AUDITORES Y CONSULTORES SRL (https://abvs.do/)
+# Firma de Contabilidad, Auditoría y Asesoría Fiscal en República Dominicana
+
 User-agent: *
 Allow: /
-Sitemap: https://www.abvs.do/sitemap.xml
+Allow: /css/
+Allow: /js/
+Allow: /img/
+
+# Sitemap Location
+Sitemap: https://abvs.do/sitemap.xml
