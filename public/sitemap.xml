@@ -3,65 +3,42 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://abvs.do/</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://abvs.do/img/logo.png</image:loc>
-      <image:title>ABVS Auditores y Consultores SRL - Logo Oficial República Dominicana</image:title>
-      <image:caption>Firma de contabilidad, auditoría financiera y asesoría fiscal en República Dominicana</image:caption>
+      <image:title>ABVS Auditores y Consultores, S.R.L.</image:title>
+      <image:caption>Logotipo oficial de ABVS Auditores y Consultores, S.R.L., Santo Domingo, República Dominicana</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://abvs.do/img/hero-office.jpg</image:loc>
-      <image:title>Sede Corporativa ABVS Auditores Santo Domingo</image:title>
-      <image:caption>Sala ejecutiva de asesoría contable y tributaria en Santo Domingo, Distrito Nacional</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://abvs.do/img/consulting-team.jpg</image:loc>
-      <image:title>Equipo de Auditores y Asesores Fiscales DGII en República Dominicana</image:title>
-      <image:caption>Consultores contables certificados y especialistas en cumplimiento tributario dominicano</image:caption>
+      <image:loc>https://abvs.do/img/og-abvs.png</image:loc>
+      <image:title>ABVS Auditores y Consultores — Contabilidad, Auditoría y Asesoría Fiscal</image:title>
+      <image:caption>Ficha institucional de ABVS Auditores y Consultores, S.R.L. (RNC 132-87168-5)</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://abvs.do/#servicios</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://abvs.do/etica-y-cumplimiento</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://abvs.do/#cobertura</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://abvs.do/politica-de-privacidad</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://abvs.do/#cotizador</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <loc>https://abvs.do/terminos-y-aviso-legal</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://abvs.do/#calendario</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://abvs.do/#firma</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://abvs.do/#faq</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://abvs.do/#contacto</loc>
-    <lastmod>2026-09-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://abvs.do/politica-de-cookies</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
